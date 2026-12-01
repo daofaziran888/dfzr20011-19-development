@@ -490,4 +490,7 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
             "生效版本": "v1.0", "备注说明": "龙子湖新增界桩"
         },
     ],
+    # 下一站领办凭据的场景文档由 NextStationService 在首次访问/重置时写入
+    # （小李、小陈竞领 08 站剧本）；这里只占位以保证 store.edit 的 UPDATE 命中。
+    "next_station": [],
 }

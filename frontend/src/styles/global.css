@@ -265,3 +265,54 @@ h2 {
   0%, 100% { opacity: 1; }
   50% { opacity: 0.6; }
 }
+
+/* 任务派发页 → 下一站领办手机页入口 */
+.ns-entry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: linear-gradient(120deg, #173c32, #256b52);
+  color: #f1f7f3;
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin: 4px 0 16px;
+  box-shadow: 0 10px 26px rgb(23 60 50 / 18%);
+}
+.ns-entry-text strong {
+  font-size: 16px;
+  letter-spacing: -0.01em;
+}
+.ns-entry-text p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #cfe2d7;
+  max-width: 640px;
+}
+.ns-entry-btn {
+  flex: none;
+  background: #dce9cc !important;
+  border-color: #dce9cc !important;
+  color: #163e32 !important;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 8px;
+}
+.ns-entry-btn:hover {
+  background: #e9f3dd !important;
+}
+@media (max-width: 720px) {
+  .ns-entry {
+    padding: 14px;
+  }
+  .ns-entry-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

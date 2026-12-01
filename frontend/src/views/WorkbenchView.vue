@@ -19,6 +19,16 @@
       </div>
     </header>
 
+    <div v-if="meta.key === 'dispatch'" class="ns-entry" data-testid="dispatch-next-station-entry">
+      <div class="ns-entry-text">
+        <strong>附近可走路线 · 下一站领办凭据（手机页）</strong>
+        <p>按当班巡护任务按距离检索仍能领走的界桩：区分可领取与仅查看，标记下一站、领取凭据、凭凭据签到；含小李/小陈竞领 08 站演练。</p>
+      </div>
+      <RouterLink class="btn primary ns-entry-btn" to="/dispatch/nearby" data-testid="open-next-station">
+        进入手机页
+      </RouterLink>
+    </div>
+
     <div class="stat-row">
       <article v-for="item in stats" :key="item.label" class="stat-card">
         <span class="stat-label">{{ item.label }}</span>
